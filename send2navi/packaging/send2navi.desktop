@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=send2Navi
+GenericName=Garmin Bluetooth transfer
+GenericName[de]=Garmin-Bluetooth-Übertragung
+Comment=Send files, routes and destinations to your GPS
+Comment[de]=Dateien, Routen und Ziele an das Navi senden
+Exec=/usr/bin/send2navi
+Icon=send2navi
+Terminal=false
+Categories=Network;FileTransfer;
+StartupNotify=false
+StartupWMClass=Send2Navi
