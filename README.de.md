@@ -2,8 +2,6 @@
 
 [English](README.md) · Deutsch
 
-<img src="packaging/icons/send2navi-128.png" alt="send2Navi" width="80">
-
 Dateien, GPX-Routen und einzelne Ziele per Bluetooth an ein Garmin-Navi senden. Für Linux mit BlueZ und Tk. Entwickelt für die DriveSmart-Gerätefamilie. Wie das Gerät auf Import und Zielanfrage reagiert, hängt von Modell und Firmware ab.
 
 ## Installation unter KDE neon und Ubuntu 24.04
