@@ -1,8 +1,6 @@
 # send2Navi 0.1
 
-<img src="packaging/icons/send2navi-128.png" alt="send2Navi application icon" width="80">
-
-**Send files, GPX routes and destinations to your Garmin GPS over Bluetooth from Linux.**
+**Send files, GPX routes and destinations to your Garmin Drivesmart GPS over Bluetooth from Linux.**
 
 English · [Deutsch](README.de.md)
 
